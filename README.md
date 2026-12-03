@@ -435,3 +435,5 @@ The project covers critical Playwright automation topics across 35 different cla
 | File Operations | Single and multiple file upload operations |
 | Wait Strategies | Auto-waiting, explicit waits, and dynamic waits |
 | Scroll Operations | Page scrolling strategies |
+
+---
