@@ -448,3 +448,4 @@ The project covers critical Playwright automation topics across 35 different cla
 | Screenshot | Full-page and element screenshot operations |
 | PDF Generation | Exporting page output as PDF |
 
+---
