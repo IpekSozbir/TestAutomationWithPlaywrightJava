@@ -454,3 +454,4 @@ The project covers critical Playwright automation topics across 35 different cla
 
 One of the key aspects that distinguishes this project is the evolutionary development of its framework architecture over time.
 
+### 1. BaseTest Strategy
